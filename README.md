@@ -72,7 +72,7 @@ This collection focuses on **open-source**, **reproducible**, and **academic-fri
 
 ### Tools & Plugins
 
--   [Knovum](https://github.com/madebyzan/knovum): open-source, local-first desktop workspace with an infinite spatial canvas, bidirectional JSON Canvas interoperability, structured notes, and on-device Whisper transcription for lecture and qualitative interview research.
+-   [Knovum](https://github.com/madebyzan/knovum): open-source desktop workspace for the material a project accumulates (interview and field recordings, lectures, PDFs, scans, clippings), with on-device transcription that keeps timestamps and speakers and answers that cite the page, paragraph or second they came from.
 -   [TopicSplit](https://andrwspt.github.io/topicsplit/): free, offline, client-side tool that splits pasted text into topic segments by meaning, useful for turning long articles or transcripts into atomic notes for Obsidian, Logseq, or other PKM tools.
 
 ### More Awesome Lists
